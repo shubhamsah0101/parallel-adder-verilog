@@ -1,0 +1,7 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+A = 0001 B = 0001 C_in = 0 | Sum = 0010 C_out = 0
+A = 0011 B = 1001 C_in = 0 | Sum = 1100 C_out = 0
+A = 0101 B = 1100 C_in = 0 | Sum = 0001 C_out = 1
+A = 1100 B = 0011 C_in = 0 | Sum = 1111 C_out = 0
+A = 1101 B = 0101 C_in = 0 | Sum = 0010 C_out = 1
